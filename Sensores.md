@@ -21,6 +21,22 @@ Alguns sensores podem ser utilizados de forma análogica e digital.
 
 ## Códigos de Exemplo
 
-'''
+```
+void setup() {
+    pinMode(A0, INPUT); // initialize Right sensor as an inut
+    pinMode(A1, INPUT); // initialize Left sensor as as input
+}
 
-'''
+void loop() {
+    // Lendo Sensores
+    int LEFT_SENSOR = analogRead(A0);
+    int RIGHT_SENSOR = analogRead(A1);
+
+    Serial.print(LEFT_SENSOR); // Imprime na serial o valor do sensor esquerdo
+    Serial.print(" ");
+    Serial.println(RIGHT_SENSOR); // Imprime na serial o valor do sensor direito
+
+    // A partir daqui seria o código de atuação
+}
+
+```
