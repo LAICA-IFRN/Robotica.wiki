@@ -8,7 +8,9 @@ Um sensor de linha infravermelho funciona com base no princípio da reflexão, e
 ## Como utilizar?
 
 O sensor deve ser colocando na parte de baixo do robo, que deve ter pelo menos um sensor para conseguir seguir a linha. Vale salientar que cada sensor tem uma distancia para a detecção, sendo responsabilidade da equipe saber quais os limites de posicionamento e distância do sensor.
+
 ![Sensor de Linha no Robô](https://europe1.discourse-cdn.com/arduino/original/4X/d/4/6/d460b00e556088ede72778eabbaf7fb7990f70f2.jpeg)
+
 Alguns sensores podem ser utilizados de forma análogica e digital.
 
 ## Tipos
