@@ -42,7 +42,63 @@ void loop() {
 ```
 
 # Sensor Ultrassônico
+## Funcionamento
 
+O sensor ultrassônico HC-SR04 funciona com base no princípio de propagação de ondas sonoras, especificamente ondas de alta frequência que são inaudíveis para os seres humanos. Ele é utilizado para medir a distância entre o sensor e alguma superfície. Essa medição é feita a partir do tempo que a onda leva para se propagar até a superfície mais próxima, refletir e retornar ao sensor. Assim, como temos a velocidade de propagação do som e o tempo, é possível calcular a distância percorrida pela onda sonora.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSFO2B-wca_VrozA4Qlx6aQHmvDrUdoKPhHQ&s)
+
+## Como utilizar?
+
+O sensor deve ser posicionado no local que melhor atenda à finalidade do seu uso. Por exemplo, se o interesse do usuário é medir a altura de algum objeto, o sensor deve ser colocado em cima do objeto, com seu emissor de ondas voltado para o solo. Ou, se o objetivo é medir a distância entre um robô e uma parede à sua frente, o sensor precisa ser posicionado na vertical. A equipe deve se atentar à maneira de posicioná-lo, verificando se não há algo obstruindo a propagação do som. É importante ressaltar que o sensor em questão possui limitações, podendo medir distâncias entre 2 cm e 4 m.
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUyr8dw1aJTaObSZtzpoU2QtfqyI-doRFKxg&s)
+
+## Tipos
+
+![](https://images.tcdn.com.br/img/img_prod/590985/sensor_ultrassonico_de_distancia_hc_sr04_modulo_arduino_580_1_20201213200010.png)
+
+## Códigos de Exemplo
+
+```
+// Definindo os pinos do sensor
+const int trigPin = 2;  // Pino TRIG
+const int echoPin = 3; // Pino ECHO
+
+void setup() {
+  // Inicializa a comunicação serial
+  Serial.begin(9600);
+  
+  // Define os modos dos pinos
+  pinMode(trigPin, OUTPUT); // TRIG como saída
+  pinMode(echoPin, INPUT);  // ECHO como entrada
+}
+
+void loop() {
+  // Inicializa o pino TRIG como baixo
+  digitalWrite(trigPin, LOW);
+  delayMicroseconds(2);
+
+  // Emite um pulso de 10 microsegundos no TRIG
+  digitalWrite(trigPin, HIGH);
+  delayMicroseconds(10);
+  digitalWrite(trigPin, LOW);
+
+  // Leitura do tempo de retorno no pino ECHO
+  long duration = pulseIn(echoPin, HIGH);
+
+  // Calcula a distância em centímetros
+  long distance = duration * 0.034 / 2;
+
+  // Exibe a distância no Serial Monitor
+  Serial.print("Distância: ");
+  Serial.print(distance);
+  Serial.println(" cm");
+
+  // Pequena pausa para evitar sobrecarga no loop
+  delay(500);
+}
+```
 # Sensor RGB
 
 # Sensor Laser
