@@ -95,8 +95,6 @@ void loop() {
   Serial.print(distance);
   Serial.println(" cm");
 
-  // Pequena pausa para evitar sobrecarga no loop
-  delay(500);
 }
 ```
 # Sensor RGB
