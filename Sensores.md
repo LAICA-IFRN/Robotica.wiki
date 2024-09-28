@@ -102,3 +102,47 @@ void loop() {
 # Sensor Laser
 
 # Sensor Acelerômetro
+## Funcionamento
+O sensor acelerômetro, em especifico o MPU6050, funciona com dois parâmetros, na detecção de aceleração e velocidade angular do sensor nos 3 eixos (X, Y e Z), baseados na gravidade da terra. Uma vez que são obtidos esses parâmetros, é possível se calcular a inclinação do sensor e a sua rotação.
+
+![](https://blog.arduinoomega.com/wp-content/uploads/2021/04/Ejes-MPU6050.jpg)
+
+## Como utilizar?
+Para fins de robótica, o sensor pode ser fixado da forma que a equipe achar mais conveniente, sendo um ponto importante que essa fixação seja forte, para evitar que haja folgas e o referido componente venha a entregar valores imprecisos. Para projetos de iniciantes, é recomendado o uso da biblioteca "[MPU6050_tockn.h](https://www.arduino.cc/reference/en/libraries/mpu6050_tockn/)" para arduino.ide.
+
+**tirar foto do robô quando voltar do recesso**
+
+O sensor citado utiliza da comunicação por I2C do microcontrolador.
+
+## Tipos
+
+![MMA7361](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa6EfYiU-iw6fDgb4NoPym4DMlTrHv4tpW0w&s) ![MPU6050](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEuK08qd5ampJtlrqhNnB4A4l8aJDJmsTA1g&s)
+
+Obs.: Cada tipo de sensor acima possui um tipo de integração ao arduino diferente.
+
+## Códigos de Exemplo
+```
+#include <MPU6050_tockn.h>  // Inclui a biblioteca "MPU6050_tockn", que facilita a interface com o sensor MPU6050
+#include <Wire.h>           // Inclui a biblioteca Wire para permitir a comunicação I2C
+
+MPU6050 mpu6050(Wire);  // Cria um objeto da classe MPU6050, que usará a comunicação I2C
+
+void setup() {
+  Serial.begin(9600);  
+  Wire.begin();          // Inicia a comunicação I2C
+  mpu6050.begin();       // Inicializa o sensor MPU6050
+  mpu6050.calcGyroOffsets(true);  // Calibração do sensor para tomar como ponto 0 o estado inicial do sensor
+}
+
+void loop() {
+  mpu6050.update();  // Atualiza os valores lidos do sensor (acelerômetro e giroscópio)
+
+  // Exibe o ângulo de inclinação (em graus) nos eixos X, Y e Z calculado a partir dos dados do giroscópio
+  Serial.print("angleX : ");          
+  Serial.print(mpu6050.getAngleX());  // Obtém o ângulo calculado no eixo X
+  Serial.print("\tangleY : ");
+  Serial.print(mpu6050.getAngleY());  // Obtém o ângulo calculado no eixo Y
+  Serial.print("\tangleZ : ");
+  Serial.println(mpu6050.getAngleZ()); // Obtém o ângulo calculado no eixo Z
+}
+```
