@@ -98,6 +98,17 @@ void loop() {
 }
 ```
 # Sensor RGB
+## Funcionamento
+O sensor RGB TCS34725 dispõe de um conjunto de fotodiodos que captam a luz refletida pela superfície, que está próxima ao sensor, e converte essa coloração para valores digitais, retornando valores para o sistema de cores RGB e para claridade, ou seja, a intensidade de vermelho, verde e azul. Dentro do sistema, a combinação deles resultam na cor e tonalidade observada pelo sensor.
+ 
+## Como utilizar?
+Com finalidade na robótica, o sensor deve ser posicionado na parte inferior do robô com seus componentes elétricos voltados para a superfície que deseja fazer a leitura de cor, sendo responsabilidade da equipe conferir se o lugar fixado é próprio para a leitura desejada. Por se tratar de um sensor que utiliza da comunicação por canal I2C, é necessário fazer uso de pelo menos duas bibliotecas, uma para a comunicação entre sensor e arduino e outra para obtenção de dados do sensor.
+
+## Tipos
+
+![](https://cdn.awsli.com.br/300x300/468/468162/produto/211602534/oficial-yxxdos.jpg) ![](https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRzbb6jUlye0beXfCe86CyiOIlCL8J1fZZwKVMLZB1mxS1EU8oj-ahivCbY3cZyeoYZ80u5Jg3enQPnvaR4KA7aik0euQ5CfW2cIRECZ2ORTONNkfuwS4CUPOmWMp-74OoD8EfoAt3ws9M&usqp=CAc) ![](https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcStPJ9aDBDrQQd3YWavivH4lv1A-qWddAgOmN6MQOXonhZMJRi2fVfUsweZhQyU4XmYiwpQDUGO6B72PZABVr7E0s-Wy3EfXanmlkRlNS4DCdqNUIObo-8BubX-_n_OmnVBXhuVPyHk&usqp=CAc) ![](https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTnvDjuoZ5eZDFm5ltPELzEf6rUX0B8uP2LCiRsmQoh4zL3L7nD3HFDkuKcf2DvhC5Z0TllX6u0Ze8BRKRYwcWknzrIC80R01azPQdmyJhcQDO3iJ_MfbzK72aAbLcN4cDvPUyAKEUWng&usqp=CAc)
+
+## Códigos de Exemplo
 
 # Sensor Laser
 
