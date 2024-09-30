@@ -23,6 +23,7 @@ Alguns sensores podem ser utilizados de forma análogica e digital.
 
 ```
 void setup() {
+    Serial.begin(9600);
     pinMode(A0, INPUT); // initialize Right sensor as an inut
     pinMode(A1, INPUT); // initialize Left sensor as as input
 }
