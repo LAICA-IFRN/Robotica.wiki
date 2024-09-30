@@ -110,6 +110,43 @@ Com finalidade na robótica, o sensor deve ser posicionado na parte inferior do 
 
 ## Códigos de Exemplo
 
+```
+#include <Wire.h>                   // Inclui a biblioteca Wire para comunicação I2C
+#include <Adafruit_TCS34725.h>     // Inclui a biblioteca para o sensor TCS34725
+
+// Cria uma instância do sensor TCS34725
+// Configura o tempo de integração para 50ms e ganho para 1x
+Adafruit_TCS34725 tcs = Adafruit_TCS34725(TCS34725_INTEGRATIONTIME_50MS, TCS34725_GAIN_1X);
+
+void setup() {
+  Serial.begin(9600);              // Inicia a comunicação serial a 9600 bps
+  Serial.println("Iniciando o sensor TCS34725...");
+
+  // Inicializa o sensor TCS34725
+  if (tcs.begin()) {
+    Serial.println("Sensor TCS34725 iniciado com sucesso!");
+  } else {
+    // Se o sensor não for encontrado, exibe uma mensagem de erro
+    Serial.println("Não foi possível encontrar o sensor TCS34725. Verifique a conexão.");
+    while (1); // Para o programa se o sensor não for encontrado
+  }
+}
+
+void loop() {
+  uint16_t r, g, b, c;            // Variáveis para armazenar os valores de R, G, B e C
+
+  // Lê os valores brutos do sensor
+  tcs.getRawData(&r, &g, &b, &c);
+
+  // Imprime os valores de R, G e B no Serial Monitor
+  Serial.print("R: "); Serial.print(r);  // Imprime o valor de R
+  Serial.print(" G: "); Serial.print(g);  // Imprime o valor de G
+  Serial.print(" B: "); Serial.println(b); // Imprime o valor de B
+
+  delay(1000); // Espera 1 segundo antes da próxima leitura
+}
+```
+
 # Sensor Laser
 
 # Sensor Acelerômetro
