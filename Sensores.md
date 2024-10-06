@@ -150,6 +150,28 @@ void loop() {
 
 # Sensor Laser
 
+## Funcionamento
+Sensores a laser tem como objetivo medir as distancias  de certos objetos
+Funciona a partir de uma onda luminosa modulada por um laser, que reflete o objato a sua frente, para medi-lo. Quando a luz é refletida e recebida novamente pelo sensor, é comparada a posição de fase da luz que foi emitida. 
+
+O mais apropriado para Arduino, e também utilizado no robô da equipe Auror é o "Sensor de Distancia a Laser Ranging Tof Arduino Hc04", que de fábrica não vem soldado. Há uma entrada GND, VIN, SCL, SDA, GP101 e XSHUT
+
+## Entradas: 
+
+A GND serve para ligação do terra (negativo do Arduino) , a VIN (alimentação do Arduino), as SCL, SDA, GP101 e XSHUT  (na prática, não usadas). 
+
+## Como utilizar?
+O mais apropriado para Arduino, e também utilizado no robô da equipe Auror é o "Sensor de Distancia a Laser Ranging Tof Arduino Hc04", que de fábrica não vem soldado. Há uma entrada GND, VIN, SCL, SDA, GP101 e XSHUT
+
+## Entradas: 
+
+A GND serve para ligação do terra (negativo do Arduino) , a VIN (alimentação do Arduino), as SCL, SDA, GP101 e XSHUT  (na prática, não usadas). 
+
+## Tipos
+
+Para Arduino, nos temos três tipos muito conhecidos que são: Arduino Hc04 (o usado), o Laser 5v Ky-008 e o Arduino Stm32 
+![](https://www.waveshare.com/img/devkit/accBoard/Laser-Sensor/Laser-Sensor-1.jpg) ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.arducore.com.br%2Fmodulo-laser-arduino&psig=AOvVaw275URpxVZjHQIjvcCvnZ7G&ust=1728321867412000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCMCOs_mi-ogDFQAAAAAdAAAAABAQ) ![](https://down-br.img.susercontent.com/file/5abb99f5595cef091924f7dbf9b00d27) 
+
 # Sensor Acelerômetro
 ## Funcionamento
 O sensor acelerômetro, em especifico o MPU6050, funciona com dois parâmetros, na detecção de aceleração e velocidade angular do sensor nos 3 eixos (X, Y e Z), baseados na gravidade da terra. Uma vez que são obtidos esses parâmetros, é possível se calcular a inclinação do sensor e a sua rotação.
