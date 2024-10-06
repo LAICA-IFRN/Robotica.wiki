@@ -154,12 +154,6 @@ void loop() {
 Sensores a laser tem como objetivo medir as distancias  de certos objetos
 Funciona a partir de uma onda luminosa modulada por um laser, que reflete o objato a sua frente, para medi-lo. Quando a luz é refletida e recebida novamente pelo sensor, é comparada a posição de fase da luz que foi emitida. 
 
-O mais apropriado para Arduino, e também utilizado no robô da equipe Auror é o "Sensor de Distancia a Laser Ranging Tof Arduino Hc04", que de fábrica não vem soldado. Há uma entrada GND, VIN, SCL, SDA, GP101 e XSHUT
-
-## Entradas: 
-
-A GND serve para ligação do terra (negativo do Arduino) , a VIN (alimentação do Arduino), as SCL, SDA, GP101 e XSHUT  (na prática, não usadas). 
-
 ## Como utilizar?
 O mais apropriado para Arduino, e também utilizado no robô da equipe Auror é o "Sensor de Distancia a Laser Ranging Tof Arduino Hc04", que de fábrica não vem soldado. Há uma entrada GND, VIN, SCL, SDA, GP101 e XSHUT
 
