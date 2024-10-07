@@ -53,5 +53,5 @@ ProtoShield: (protoboard)
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzhZZgDpmaw9uMCj0ZMgZ67JA1A-RVVLUWcA&s)
 Wave Shield: (saída de áudio) 
 
-![](https://www.usinainfo.com.br/blog/wp-)
+![](https://www.usinainfo.com.br/blog/wp-content/uploads/2019/11/motor-shield-l293D-scaled.jpg)
 MotorShield L293D
