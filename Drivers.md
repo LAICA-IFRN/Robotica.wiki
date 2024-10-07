@@ -31,3 +31,27 @@ Quando todas estão fechadas, nada acontece e quando CH1 e CH3 estão fechadas, 
 # PWM Driver
 
 # Arduino Shield
+
+## Funcionamento
+
+Placas Shields são placas que podem ser acopladas ao Arduino, de forma que fica a cima com o objetivo de melhorar e adicionais capacidades. 
+Cada placa tem uma especialidade diferente, alguns serve para aumentar a quantidade de pinos, a exemplo, outras servem para colocar música, conectar a placa à internet e controlar motores. 
+
+![](https://cdn.iset.io/assets/46980/produtos/7631/arduino-shield-v5.0.jpg)
+
+## Como utilizar?
+
+Para utilizar, basta acoplar sobre a placa Arduino. 
+
+## Tipos
+
+![](https://cdn.awsli.com.br/600x1000/78/78150/produto/107764818/9f7d1c503f.jpg) 
+
+![](https://www.msseletronica.com.br/imagens/910_355.jpg)
+ProtoShield: (protoboard) 
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzhZZgDpmaw9uMCj0ZMgZ67JA1A-RVVLUWcA&s)
+Wave Shield: (saída de áudio) 
+
+![](https://www.usinainfo.com.br/blog/wp-)
+MotorShield L293D
