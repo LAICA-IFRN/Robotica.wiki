@@ -49,8 +49,6 @@ Na figura, há 4 canais, com quatro combinações diferentes de 0 e 1, para esco
 
 ![](https://down-br.img.susercontent.com/file/41f28eee56bdccd667ef3e3a05ac1b23) CJMCU-4051
 
-![](https://cdn.awsli.com.br/78/78150/produto/259334872/modulo_multiplexador_8_canais_i2c_tca9548_2-vil5tvaszs.png) I2C TCA9548
-
 ## Códigos de Exemplo
 ...
 
