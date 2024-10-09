@@ -151,11 +151,10 @@ void loop() {
 # Sensor Laser
 
 ## Funcionamento
-Sensores a laser tem como objetivo medir as distancias  de certos objetos
-Funciona a partir de uma onda luminosa modulada por um laser, que reflete o objato a sua frente, para medi-lo. Quando a luz é refletida e recebida novamente pelo sensor, é comparada a posição de fase da luz que foi emitida. 
+Igualmente ao ultrassônico, os sensores a laser tem como objetivo medir as distancias  de certos objetos. Diferente do ultrassônico, ele funciona a partir da emissão de uma onda luminosa modulada por um laser, que reflete no objeto a sua frente, para medi-lo. Quando a luz é refletida e recebida novamente pelo sensor, a partir do tempo decorrido entre envio e recebimento, é possível calcular a distância obtendo-o juntamente da velocidade em que a luz percorre o ambiente.
 
 ## Como utilizar?
-O mais apropriado para Arduino, e também utilizado no robô da equipe Auror é o "Sensor de Distancia a Laser Ranging Tof Arduino Hc04", que de fábrica não vem soldado. Há uma entrada GND, VIN, SCL, SDA, GP101 e XSHUT
+O mais indicado para o uso com finalidades robóticas é o sensor a laser Vl53l0x. Para poder integrá-lo ao arduino, utiliza-se a comunicação por I2C com as portas SCL e SDA. Além disso, para facilitar, é necessário o uso de bibliotecas para o sensor. A mais indicada é a biblioteca "[Adafruit_VL53L0X](https://www.arduino.cc/reference/en/libraries/adafruit_vl53l0x/)". Em relaçao ao seu posicionamento, fica a critério da equipe decidir a posição que mais lhes convêm.
 
 ## Entradas: 
 
@@ -163,8 +162,7 @@ A GND serve para ligação do terra (negativo do Arduino) , a VIN (alimentação
 
 ## Tipos
 
-Para Arduino, nos temos três tipos muito conhecidos que são: Arduino Hc04 (o usado), o Laser 5v Ky-008 e o Arduino Stm32 
-![](https://www.waveshare.com/img/devkit/accBoard/Laser-Sensor/Laser-Sensor-1.jpg) ![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.arducore.com.br%2Fmodulo-laser-arduino&psig=AOvVaw275URpxVZjHQIjvcCvnZ7G&ust=1728321867412000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCMCOs_mi-ogDFQAAAAAdAAAAABAQ) ![](https://down-br.img.susercontent.com/file/5abb99f5595cef091924f7dbf9b00d27) 
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTzft-XGyqm2eXpXRl0ZO6xZ0fSOv6G94Uug&s) ![](https://cdn.awsli.com.br/600x700/980/980586/produto/36171146/ce19b0e588.jpg) ![](https://www.waveshare.com/img/devkit/accBoard/Laser-Sensor/Laser-Sensor-1.jpg) 
 
 # Sensor Acelerômetro
 ## Funcionamento
