@@ -7,24 +7,83 @@ Seu nome faz jus ao esquema de ligação que lembra um H, já que a carga fica l
 
 ![Ponte H](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSauOyirLeLs9Cpm8crvznVFnvFiAGqQPjJtA&s)
 
-A mais utilizada no dia a dia do LAICA é a Ponte H Dupla L 298N 
-
 ## Como utilizar?
+No driver em questão, possui 4 saídas para a ligação de 2 motores DC, sendo OUT1 e OUT2 para um motor e OUT3 e OUT4 para outro motor. Para permitir o funcionamento da placa, é necessário alimentá-la nas entradas VCC e GND. Por Conseguinte, são utilizadas as entradas IN1, IN2, IN3 E IN4 para controlar o sentido em que cada motor irá girar, sendo os terminais IN1 e IN2 para o motor conectado à saída dos pinos OUT1 e OUT2 e os terminais IN3 e IN3 controladores do motor da outra saída. Já a entrada ENA e ENB são responsáveis por receber o sinal PWM, que permite um controle da velocidade do motor.
 
-Para alterar o sentido de rotação de um ou mais motores é necessário inverter o sentido da correte. Devemos nos atentar a quais chaves ligar, podendo ocasionar um curto circuito. 
-É importante destacar que essas chaves não são mecânicas, ou seja, é necessário um circuito que controle cada uma delas, podendo ser controladas por microcontroladores, no caso, o Arduino. 
-Por exemplo:
-Se as chaves CH1 e CH4 estiverem fechadas, o motor gira para o sentido horário. Caso a CH2 e a CH3 estivessem fechadas, sentido anti-horário. 
-Quando todas estão fechadas, nada acontece e quando CH1 e CH3 estão fechadas, ocasionando um curto circuito, assim como as chaves CH2 e CH4.
+![ponte H](https://i0.wp.com/www.blogdarobotica.com/wp-content/uploads/2023/02/Figura-2-Pinos-do-driver-ponte-H-dupla-L298N.png?resize=1024%2C576&ssl=1)
 
 ## Tipos
 
-![ponte H](https://i0.wp.com/www.blogdarobotica.com/wp-content/uploads/2023/02/Figura-2-Pinos-do-driver-ponte-H-dupla-L298N.png?resize=1024%2C576&ssl=1) L298N
+![](https://images.tcdn.com.br/img/img_prod/672486/driver_ponte_h_l298n_113_1_dcdd8928e2f74f4d2a042e4ba788661a.jpg) ![](https://cdn.awsli.com.br/78/78150/produto/19324072/4af46fbddf.jpg) ![](https://www.saravati.com.br/media/catalog/product/cache/ff61517d26ace703648229d56c081b52/2/3/23f1c9696a.jpg)
 
-![Ponte H](https://cdn.awsli.com.br/2500x2500/710/710156/produto/127907367/45e22f2c9d.jpg) L9110
 
 ## Códigos de Exemplo
-...
+
+```
+// Definindo os pinos do motor A
+const int motorA_IN1 = 2;
+const int motorA_IN2 = 3;
+const int motorA_ENA = 4;
+
+// Definindo os pinos do motor B
+const int motorB_IN1 = 5;
+const int motorB_IN2 = 6;
+const int motorB_ENB = 7;
+
+void setup() {
+  // Inicializando os pinos como saída
+  pinMode(motorA_IN1, OUTPUT);
+  pinMode(motorA_IN2, OUTPUT);
+  pinMode(motorA_ENA, OUTPUT);
+  
+  pinMode(motorB_IN1, OUTPUT);
+  pinMode(motorB_IN2, OUTPUT);
+  pinMode(motorB_ENB, OUTPUT);
+}
+
+void loop() {
+  // Mover motor A para frente
+  digitalWrite(motorA_IN1, HIGH);
+  digitalWrite(motorA_IN2, LOW);
+  analogWrite(motorA_ENA, 255); // Velocidade máxima
+
+  // Mover motor B para frente
+  digitalWrite(motorB_IN1, HIGH);
+  digitalWrite(motorB_IN2, LOW);
+  analogWrite(motorB_ENB, 255); // Velocidade máxima
+  delay(2000); // Tempo de execução
+
+  // Parar motores
+  pararMotores();
+  delay(1000); // Espera 1 segundo
+
+  // Mover motor A para trás
+  digitalWrite(motorA_IN1, LOW);
+  digitalWrite(motorA_IN2, HIGH);
+  analogWrite(motorA_ENA, 255); // Velocidade máxima
+
+  // Mover motor B para trás
+  digitalWrite(motorB_IN1, LOW);
+  digitalWrite(motorB_IN2, HIGH);
+  analogWrite(motorB_ENB, 255); // Velocidade máxima
+  delay(2000); // Tempo de execução
+
+  // Parar os motores utilizando uma função
+  pararMotores();
+  delay(1000); // Espera 1 segundo
+}
+
+void pararMotores() {
+  digitalWrite(motorA_IN1, LOW);
+  digitalWrite(motorA_IN2, LOW);
+  analogWrite(motorA_ENA, 0); // Parar motor A
+
+  digitalWrite(motorB_IN1, LOW);
+  digitalWrite(motorB_IN2, LOW);
+  analogWrite(motorB_ENB, 0); // Parar motor B
+}
+
+```
 
 # Multiplexador
 
