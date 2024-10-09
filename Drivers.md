@@ -111,8 +111,6 @@ Na figura, há 4 canais, com quatro combinações diferentes de 0 e 1, para esco
 ## Códigos de Exemplo
 ...
 
-# PWM Driver
-
 # Arduino Shield
 
 ## Funcionamento
