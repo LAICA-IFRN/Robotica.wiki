@@ -158,6 +158,45 @@ O mais indicado para o uso com finalidades robóticas é o sensor a laser Vl53l0
 ## Tipos
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTzft-XGyqm2eXpXRl0ZO6xZ0fSOv6G94Uug&s) ![](https://cdn.awsli.com.br/600x700/980/980586/produto/36171146/ce19b0e588.jpg) ![](https://www.waveshare.com/img/devkit/accBoard/Laser-Sensor/Laser-Sensor-1.jpg) 
 
+## Códigos de Exemplo
+```
+#include <Wire.h>                     // Inclui a biblioteca Wire para comunicação I2C
+#include <Adafruit_VL53L0X.h>        // Inclui a biblioteca Adafruit para o sensor VL53L0X
+
+// Cria um objeto para o sensor VL53L0X
+Adafruit_VL53L0X lox = Adafruit_VL53L0X();
+
+void setup() {
+  Serial.begin(115200);              // Inicializa a comunicação serial a 115200 bps
+  Serial.println("VL53L0X Laser Distance Sensor Test"); // Mensagem inicial
+
+  // Tenta inicializar o sensor
+  if (!lox.begin()) {
+    Serial.println("Falha ao encontrar o sensor VL53L0X!"); // Mensagem de erro se não encontrar o sensor
+    while (1) { delay(10); }       // Para o programa aqui em caso de falha
+  }
+  Serial.println("Sensor VL53L0X encontrado!"); // Mensagem de sucesso
+}
+
+void loop() {
+  VL53L0X_RangingMeasurementData_t measure; // Estrutura para armazenar os dados da medição
+  
+  // Realiza a medição de distância; 'false' evita imprimir a saída automaticamente
+  lox.rangingTest(&measure, false); 
+
+  // Verifica se a medição é válida (RangeStatus diferente de 4)
+  if (measure.RangeStatus != 4) {  
+    Serial.print("Distância (mm): "); // Imprime a distância medida
+    Serial.println(measure.RangeMilliMeter); // Mostra a distância em milímetros
+  } else {
+    Serial.println("Sensor fora de alcance"); // Mensagem se o sensor não conseguir medir
+  }
+  
+  delay(100); // Espera 100 ms antes da próxima medição
+}
+
+```
+
 # Sensor Acelerômetro
 ## Funcionamento
 O sensor acelerômetro, em especifico o MPU6050, funciona com dois parâmetros, na detecção de aceleração e velocidade angular do sensor nos 3 eixos (X, Y e Z), baseados na gravidade da terra. Uma vez que são obtidos esses parâmetros, é possível se calcular a inclinação do sensor e a sua rotação.
