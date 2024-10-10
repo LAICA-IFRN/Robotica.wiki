@@ -89,27 +89,11 @@ void pararMotores() {
 
 ## Funcionamento
 
-O Multiplexador(MUX) serve principalmente para evitar usar muitas portas do Arduino.
-Controlamos várias saídas do Arduino por um único fio. 
-
 ## Como utilizar?
-
-O mais básico funciona a partir de 0 e 1, podendo formar muitas combinações de saídas, apenas é necessário indicar qual devemos utilizar. 
-
-![](https://i0.wp.com/autocorerobotica.blog.br/wp-content/uploads/2022/10/autocore_mux.jpg?resize=768%2C432&ssl=1)
-
-Na figura, há 4 canais, com quatro combinações diferentes de 0 e 1, para escolher qual porta sair basta deixar claro qual combinação corresponde a porta escolhida. 
-
-![](https://i0.wp.com/autocorerobotica.blog.br/wp-content/uploads/2022/10/AUTOCORE-Branco-1500-%C3%97-1080-px.png?resize=768%2C553&ssl=1)
 
 ## Tipos
 
-![](https://www.arduinoecia.com.br/wp-content/uploads/2024/04/Modulo-Multiplexador-16-canais-CD74HC4067-5.jpg) CD74HC4067
-
-![](https://down-br.img.susercontent.com/file/41f28eee56bdccd667ef3e3a05ac1b23) CJMCU-4051
-
 ## Códigos de Exemplo
-...
 
 # Arduino Shield
 
