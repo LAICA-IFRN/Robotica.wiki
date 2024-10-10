@@ -152,6 +152,8 @@ void loop() {
 ## Funcionamento
 Igualmente ao ultrassônico, os sensores a laser tem como objetivo medir as distancias  de certos objetos. Diferente do ultrassônico, ele funciona a partir da emissão de uma onda luminosa modulada por um laser, que reflete no objeto a sua frente, para medi-lo. Quando a luz é refletida e recebida novamente pelo sensor, a partir do tempo decorrido entre envio e recebimento, é possível calcular a distância obtendo-o juntamente da velocidade em que a luz percorre o ambiente.
 
+![](https://embarcados.com.br/wp-content/uploads/2020/10/Figura-3.jpg.webp)
+
 ## Como utilizar?
 O mais indicado para o uso com finalidades robóticas é o sensor a laser Vl53l0x. Para poder integrá-lo ao arduino, utiliza-se a comunicação por I2C com as portas SCL e SDA. Além disso, para facilitar, é necessário o uso de bibliotecas para o sensor. A mais indicada é a biblioteca "[Adafruit_VL53L0X](https://www.arduino.cc/reference/en/libraries/adafruit_vl53l0x/)". Em relaçao ao seu posicionamento, fica a critério da equipe decidir a posição que mais lhes convêm.
 
