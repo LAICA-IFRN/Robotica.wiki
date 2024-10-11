@@ -47,18 +47,16 @@ void loop() {
 
 O sensor ultrassônico HC-SR04 funciona com base no princípio de propagação de ondas sonoras, especificamente ondas de alta frequência que são inaudíveis para os seres humanos. Ele é utilizado para medir a distância entre o sensor e alguma superfície. Essa medição é feita a partir do tempo que a onda leva para se propagar até a superfície mais próxima, refletir e retornar ao sensor. Assim, como temos a velocidade de propagação do som e o tempo, é possível calcular a distância percorrida pela onda sonora.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSFO2B-wca_VrozA4Qlx6aQHmvDrUdoKPhHQ&s)
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378179678441543/p_rtfikhyr.png?ex=670acb1e&is=6709799e&hm=86aebbff739f6e535d80fd733578d324b21cdcfe47af6f30b336c3d60b7c3454&)
 
 ## Como utilizar?
 
 O sensor deve ser posicionado no local que melhor atenda à finalidade do seu uso. Por exemplo, se o interesse do usuário é medir a altura de algum objeto, o sensor deve ser colocado em cima do objeto, com seu emissor de ondas voltado para o solo. Ou, se o objetivo é medir a distância entre um robô e uma parede à sua frente, o sensor precisa ser posicionado na vertical. A equipe deve se atentar à maneira de posicioná-lo, verificando se não há algo obstruindo a propagação do som. É importante ressaltar que o sensor em questão possui limitações, podendo medir distâncias entre 2 cm e 4 m.
 
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUyr8dw1aJTaObSZtzpoU2QtfqyI-doRFKxg&s)
-
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378253674610718/Design_sem_nome.png?ex=670acb30&is=670979b0&hm=e469982ada82d39f34a326cb2afdef10b0383fdd6da15ce116c8623a8dd3bf2f&)
 ## Tipos
 
-![](https://images.tcdn.com.br/img/img_prod/590985/sensor_ultrassonico_de_distancia_hc_sr04_modulo_arduino_580_1_20201213200010.png)
-
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378179997339708/uyfr.png?ex=670acb1e&is=6709799e&hm=066ab6aa109b05ebd6fa4f5e0b5cf3641aa09ad1d761bb4bee6d0e2589bc4ad5&)
 ## Códigos de Exemplo
 
 ```
@@ -107,7 +105,7 @@ Com finalidade na robótica, o sensor deve ser posicionado na parte inferior do 
 
 ## Tipos
 
-![](https://cdn.awsli.com.br/300x300/468/468162/produto/211602534/oficial-yxxdos.jpg) ![](https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRzbb6jUlye0beXfCe86CyiOIlCL8J1fZZwKVMLZB1mxS1EU8oj-ahivCbY3cZyeoYZ80u5Jg3enQPnvaR4KA7aik0euQ5CfW2cIRECZ2ORTONNkfuwS4CUPOmWMp-74OoD8EfoAt3ws9M&usqp=CAc) ![](https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcStPJ9aDBDrQQd3YWavivH4lv1A-qWddAgOmN6MQOXonhZMJRi2fVfUsweZhQyU4XmYiwpQDUGO6B72PZABVr7E0s-Wy3EfXanmlkRlNS4DCdqNUIObo-8BubX-_n_OmnVBXhuVPyHk&usqp=CAc) ![](https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTnvDjuoZ5eZDFm5ltPELzEf6rUX0B8uP2LCiRsmQoh4zL3L7nD3HFDkuKcf2DvhC5Z0TllX6u0Ze8BRKRYwcWknzrIC80R01azPQdmyJhcQDO3iJ_MfbzK72aAbLcN4cDvPUyAKEUWng&usqp=CAc)
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378179385102477/ougvkj.png?ex=670acb1e&is=6709799e&hm=15c331e8f212d7669acd48bba7ac88421b5a9201642b3a69dbaea875292d30bd&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378178432995430/kjfc.png?ex=670acb1e&is=6709799e&hm=20f5edba6528f72971d4fb0be4b8bdae5c97c699f7aae7694b86c58a3d940424&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378178172682270/jhgdj.png?ex=670acb1e&is=6709799e&hm=7512ef73b53e84bbc7c32bca06b6930dc52316dc8e4c4f056ad5b9a95a990c59&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378289133125652/dadojfhbsl.png?ex=670acb38&is=670979b8&hm=7f93d8de703f15ba01f1b757fad7bb66f1ec3997185980cbf2b095a99fb62278&)
 
 ## Códigos de Exemplo
 
@@ -158,7 +156,7 @@ Igualmente ao ultrassônico, os sensores a laser tem como objetivo medir as dist
 O mais indicado para o uso com finalidades robóticas é o sensor a laser Vl53l0x. Para poder integrá-lo ao arduino, utiliza-se a comunicação por I2C com as portas SCL e SDA. Além disso, para facilitar, é necessário o uso de bibliotecas para o sensor. A mais indicada é a biblioteca "[Adafruit_VL53L0X](https://www.arduino.cc/reference/en/libraries/adafruit_vl53l0x/)". Em relaçao ao seu posicionamento, fica a critério da equipe decidir a posição que mais lhes convêm.
 
 ## Tipos
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTzft-XGyqm2eXpXRl0ZO6xZ0fSOv6G94Uug&s) ![](https://cdn.awsli.com.br/600x700/980/980586/produto/36171146/ce19b0e588.jpg) ![](https://www.waveshare.com/img/devkit/accBoard/Laser-Sensor/Laser-Sensor-1.jpg) 
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378254484111440/efdljve.png?ex=670acb30&is=670979b0&hm=afcb3e09675310ef09d28b297c46c6958678e4c535b19bef54e2e3c68c9382f4&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378252126785556/Design_sem_nome_1.png?ex=670acb2f&is=670979af&hm=ffd4e367b33a1a3ffe7745403346ee609067e255802023256545838585585bce&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378252126785556/Design_sem_nome_1.png?ex=670acb2f&is=670979af&hm=ffd4e367b33a1a3ffe7745403346ee609067e255802023256545838585585bce&)
 
 ## Códigos de Exemplo
 ```
@@ -203,7 +201,7 @@ void loop() {
 ## Funcionamento
 O sensor acelerômetro, em especifico o MPU6050, funciona com dois parâmetros, na detecção de aceleração e velocidade angular do sensor nos 3 eixos (X, Y e Z), baseados na gravidade da terra. Uma vez que são obtidos esses parâmetros, é possível se calcular a inclinação do sensor e a sua rotação.
 
-![](https://blog.arduinoomega.com/wp-content/uploads/2021/04/Ejes-MPU6050.jpg)
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378180311908442/wegfhkmrffuhyt.png?ex=670acb1e&is=6709799e&hm=b56d8e5d1de5df647ea58991a0b33aefc043606f99ea8fac0c52eefeadae121b&) 
 
 ## Como utilizar?
 Para fins de robótica, o sensor pode ser fixado da forma que a equipe achar mais conveniente, sendo um ponto importante que essa fixação seja forte, para evitar que haja folgas e o referido componente venha a entregar valores imprecisos. Para projetos de iniciantes, é recomendado o uso da biblioteca "[MPU6050_tockn.h](https://www.arduino.cc/reference/en/libraries/mpu6050_tockn/)" para arduino.ide.
@@ -214,8 +212,7 @@ O sensor citado utiliza da comunicação por I2C do microcontrolador.
 
 ## Tipos
 
-![MMA7361](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa6EfYiU-iw6fDgb4NoPym4DMlTrHv4tpW0w&s) ![MPU6050](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEuK08qd5ampJtlrqhNnB4A4l8aJDJmsTA1g&s)
-
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378288088616960/2.png?ex=670acb38&is=670979b8&hm=9ecf4f2b3d927de57408c62ece719b5bef36a5cca68073fc3e6eacb7bab28d46&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378287610597458/1.png?ex=670acb38&is=670979b8&hm=caad1f559b833466edf829fda1a4d3e0551a1f56b05e8f3083f3f11df04d8c85&)
 Obs.: Cada tipo de sensor acima possui um tipo de integração ao arduino diferente.
 
 ## Códigos de Exemplo
