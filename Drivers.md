@@ -5,17 +5,16 @@
 A ponte H é um driver usado em motores de corrente contínua. Basicamente ele permite que um motor funcione no sentido horário e no anti-horário. 
 Seu nome faz jus ao esquema de ligação que lembra um H, já que a carga fica ligada entre quatro chaves, assim como mostrada na figura:
 
-![Ponte H](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSauOyirLeLs9Cpm8crvznVFnvFiAGqQPjJtA&s)
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378178768535593/mgxzsd.png?ex=670e16de&is=670cc55e&hm=7a9737e70754b7969d97f2f85bd2026f05c6c82f3279e1c7b717c62de1af1362&)
 
 ## Como utilizar?
 No driver em questão, possui 4 saídas para a ligação de 2 motores DC, sendo OUT1 e OUT2 para um motor e OUT3 e OUT4 para outro motor. Para permitir o funcionamento da placa, é necessário alimentá-la nas entradas VCC e GND. Por Conseguinte, são utilizadas as entradas IN1, IN2, IN3 E IN4 para controlar o sentido em que cada motor irá girar, sendo os terminais IN1 e IN2 para o motor conectado à saída dos pinos OUT1 e OUT2 e os terminais IN3 e IN3 controladores do motor da outra saída. Já a entrada ENA e ENB são responsáveis por receber o sinal PWM, que permite um controle da velocidade do motor.
 
-![ponte H](https://i0.wp.com/www.blogdarobotica.com/wp-content/uploads/2023/02/Figura-2-Pinos-do-driver-ponte-H-dupla-L298N.png?resize=1024%2C576&ssl=1)
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378255050080367/iw4t.png?ex=670e16f0&is=670cc570&hm=b706c9621f3fa3d606a4d72376ebda1720f4742e90d57424d877b1f6f8b29bca&)
 
 ## Tipos
 
-![](https://images.tcdn.com.br/img/img_prod/672486/driver_ponte_h_l298n_113_1_dcdd8928e2f74f4d2a042e4ba788661a.jpg) ![](https://cdn.awsli.com.br/78/78150/produto/19324072/4af46fbddf.jpg) ![](https://www.saravati.com.br/media/catalog/product/cache/ff61517d26ace703648229d56c081b52/2/3/23f1c9696a.jpg)
-
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378252432965723/Design_sem_nome_2.png?ex=670e16ef&is=670cc56f&hm=ed0ca3894e4dae7f3f8133b28c0a02c00f9b993c677c0d3652b1f46f33a68349&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378252768645210/Design_sem_nome_3.png?ex=670e16ef&is=670cc56f&hm=fda3d6407f62497eaec446688c25e5b91dd18fb95814ba0d48808755ef5e1300&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378253108252865/Design_sem_nome_4.png?ex=670e16ef&is=670cc56f&hm=c0980285f79790a586291f0d10352c454a2bf93a922c9dcc6a49b790d12e3047&)
 
 ## Códigos de Exemplo
 
@@ -102,7 +101,7 @@ void pararMotores() {
 Placas Shields são placas que podem ser acopladas ao Arduino, de forma que fica a cima com o objetivo de melhorar e adicionais capacidades. 
 Cada placa tem uma especialidade diferente, alguns serve para aumentar a quantidade de pinos, a exemplo, outras servem para colocar música, conectar a placa à internet e controlar motores. 
 
-![](https://cdn.iset.io/assets/46980/produtos/7631/arduino-shield-v5.0.jpg)
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378253108252865/Design_sem_nome_4.png?ex=670e16ef&is=670cc56f&hm=c0980285f79790a586291f0d10352c454a2bf93a922c9dcc6a49b790d12e3047&)
 
 ## Como utilizar?
 
@@ -110,13 +109,7 @@ Para utilizar, basta acoplar sobre a placa Arduino.
 
 ## Tipos
 
-![](https://cdn.awsli.com.br/600x1000/78/78150/produto/107764818/9f7d1c503f.jpg) 
-
-![](https://www.msseletronica.com.br/imagens/910_355.jpg)
-ProtoShield: (protoboard) 
-
-![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzhZZgDpmaw9uMCj0ZMgZ67JA1A-RVVLUWcA&s)
-Wave Shield: (saída de áudio) 
-
-![](https://www.usinainfo.com.br/blog/wp-content/uploads/2019/11/motor-shield-l293D-scaled.jpg)
-MotorShield L293D
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378288873209946/4.png?ex=670e16f8&is=670cc578&hm=beeee163f1f639ce6be40e98894bd8644631bce9c6ed17af561650ca4194f472&) 
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378288382349382/3.png?ex=670e16f8&is=670cc578&hm=bc3930d1cd45b7ea19dfa5797537a1b7a9d03a320ee2f50e6e6cf3ebdd1a276e&) 
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378253360042017/Design_sem_nome_5.png?ex=670e16ef&is=670cc56f&hm=b5ba997ae7148122a017d2b26c9b290321243dd3af38da7573619177108c1f60&)
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378180550856735/xgsdxfrg.png?ex=670e16de&is=670cc55e&hm=dac0852d8668839ae7c190426db896288eff1c6f2768f0035e5b1bad0adc7da7&)
