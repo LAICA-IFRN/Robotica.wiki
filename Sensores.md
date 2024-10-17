@@ -156,7 +156,7 @@ Igualmente ao ultrassônico, os sensores a laser tem como objetivo medir as dist
 O mais indicado para o uso com finalidades robóticas é o sensor a laser Vl53l0x. Para poder integrá-lo ao arduino, utiliza-se a comunicação por I2C com as portas SCL e SDA. Além disso, para facilitar, é necessário o uso de bibliotecas para o sensor. A mais indicada é a biblioteca "[Adafruit_VL53L0X](https://www.arduino.cc/reference/en/libraries/adafruit_vl53l0x/)". Em relaçao ao seu posicionamento, fica a critério da equipe decidir a posição que mais lhes convêm.
 
 ## Tipos
-![](https://cdn.discordapp.com/attachments/878076347468120094/1294378254484111440/efdljve.png?ex=670acb30&is=670979b0&hm=afcb3e09675310ef09d28b297c46c6958678e4c535b19bef54e2e3c68c9382f4&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378252126785556/Design_sem_nome_1.png?ex=670acb2f&is=670979af&hm=ffd4e367b33a1a3ffe7745403346ee609067e255802023256545838585585bce&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378252126785556/Design_sem_nome_1.png?ex=670acb2f&is=670979af&hm=ffd4e367b33a1a3ffe7745403346ee609067e255802023256545838585585bce&)
+![](https://cdn.discordapp.com/attachments/878076347468120094/1294378254484111440/efdljve.png?ex=670acb30&is=670979b0&hm=afcb3e09675310ef09d28b297c46c6958678e4c535b19bef54e2e3c68c9382f4&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378252126785556/Design_sem_nome_1.png?ex=670acb2f&is=670979af&hm=ffd4e367b33a1a3ffe7745403346ee609067e255802023256545838585585bce&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378179011543051/ojfrgthb.png?ex=6711629e&is=6710111e&hm=80b6e6002930b0fd8e36488c48548fdc5661c79b8a703f763b1a4727a3d46d8c&)
 
 ## Códigos de Exemplo
 ```
