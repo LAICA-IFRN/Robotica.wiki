@@ -87,10 +87,16 @@ void pararMotores() {
 # Multiplexador
 
 ## Funcionamento
+O módulo multiplexador é um driver usado com a finalidade de ampliar a quantidade de dispositivos de comunicação I2C em um único barramento, chegando até a 8 componentes por módulo ou 64, quando usado mais de um módulo em cascata. O multiplexador permite endereçar o barramento o qual deseja usar, o que possibilita expandir os canais I2C.
+
 
 ## Como utilizar?
+Para utilizá-lo, a alimentação nos pinos VIN e GND com tensões entre 1,65V a 5,5V. Em seguida, requer que seja feita a conexão do barramento I2C do módulo com o Arduino nos pinos SDA e SCL. Por ser possível usar até 8 placas em cascata, é necessário atribuir um endereço/numeração a partir dos pinos A0, A1 e A2 por uma sistema binário, o qual a porta tem valor 1 quando aterrada ao GND, dessa forma, a numeração obedece a tabela a seguir. Feitas as devidas conexões, estão a disposições do usuário 8 canais numerados de SC0 a SC7 e SD0 a SD7.
+Para a programação, é preciso fazer uso da biblioteca básica do "Wire.H", que tem como objetivo gerenciar os dispositivos I2C.
 
+![](https://www.usinainfo.com.br/blog/wp-content/uploads/2021/10/tabela-de-enderecamento-multiplexador-i2c.jpg) ![](https://www.usinainfo.com.br/blog/wp-content/uploads/2021/10/pinout-multiplexador.jpg)
 ## Tipos
+
 
 ## Códigos de Exemplo
 
