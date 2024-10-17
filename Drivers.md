@@ -94,12 +94,48 @@ O módulo multiplexador é um driver usado com a finalidade de ampliar a quantid
 Para utilizá-lo, a alimentação nos pinos VIN e GND com tensões entre 1,65V a 5,5V. Em seguida, requer que seja feita a conexão do barramento I2C do módulo com o Arduino nos pinos SDA e SCL. Por ser possível usar até 8 placas em cascata, é necessário atribuir um endereço/numeração a partir dos pinos A0, A1 e A2 por uma sistema binário, o qual a porta tem valor 1 quando aterrada ao GND, dessa forma, a numeração obedece a tabela a seguir. Feitas as devidas conexões, estão a disposições do usuário 8 canais numerados de SC0 a SC7 e SD0 a SD7.
 Para a programação, é preciso fazer uso da biblioteca básica do "Wire.H", que tem como objetivo gerenciar os dispositivos I2C.
 
-![](https://www.usinainfo.com.br/blog/wp-content/uploads/2021/10/tabela-de-enderecamento-multiplexador-i2c.jpg) ![](https://www.usinainfo.com.br/blog/wp-content/uploads/2021/10/pinout-multiplexador.jpg)
+![](https://cdn.discordapp.com/attachments/878076347468120094/1296562013681619096/jhgfd.png?ex=6712bcf9&is=67116b79&hm=3ed58597ece3e1a0abe5ddd135503ffa826fef99626bbe83aa827e8a1cc469dc&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1296562013958312027/sdaf_.png?ex=6712bcf9&is=67116b79&hm=a275dae0b5a22df4a14bcb5aca7b3ee509ac828d2b4c24feffafb9464a048b14&)
 ## Tipos
-
+![](https://cdn.discordapp.com/attachments/878076347468120094/1296562013169913907/Design_sem_nome_6.png?ex=6712bcf8&is=67116b78&hm=1ddc93eca5d1aac35c14fe1b1948689fdb61c530a68318c8d6798fe85272e0d3&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1296562013404659786/hgf.png?ex=6712bcf8&is=67116b78&hm=f108b201edb6d116c418461232f6f9738cac80b50676cfe80fb6c13be337bce5&)
 
 ## Códigos de Exemplo
+```
+#include <Wire.h>
 
+// Endereço I2C do TCA9548A
+#define TCA9548A_ADDRESS 0x70
+
+// Função para ativar um canal específico no TCA9548A
+void tcaSelect(uint8_t channel) {
+  if (channel > 7) return; // Verifica se o canal está entre 0 e 7
+  Wire.beginTransmission(TCA9548A_ADDRESS); // Inicia a comunicação com o TCA9548A
+  Wire.write(1 << channel); // Envia o comando para ativar o canal escolhido
+  Wire.endTransmission(); // Finaliza a comunicação
+}
+
+void setup() {
+  Wire.begin(); // Inicia a comunicação I2C
+  Serial.begin(9600); // Inicia a comunicação serial para monitoramento
+  
+  // Ativa cada canal do TCA9548A
+  for (uint8_t i = 0; i < 8; i++) {
+    tcaSelect(i); // Seleciona o canal i
+    Serial.print("Canal "); // Imprime o número do canal selecionado
+    Serial.print(i);
+    Serial.println(" selecionado."); // Mensagem de confirmação
+
+    // Aqui você pode adicionar o código para interagir com o dispositivo conectado ao canal
+    // Por exemplo, ler dados de um sensor ou fazer uma ação.
+    
+    delay(1000); // Aguarda um segundo antes de mudar para o próximo canal
+  }
+}
+
+void loop() {
+  // O loop principal está vazio, pois só precisamos testar os canais uma vez no setup. De acordo com a necessidade do usuário, desenvolve-se o código
+}
+
+```
 # Arduino Shield
 
 ## Funcionamento
