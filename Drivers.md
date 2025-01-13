@@ -94,9 +94,9 @@ O módulo multiplexador é um driver usado com a finalidade de ampliar a quantid
 Para utilizá-lo, a alimentação nos pinos VIN e GND com tensões entre 1,65V a 5,5V. Em seguida, requer que seja feita a conexão do barramento I2C do módulo com o Arduino nos pinos SDA e SCL. Por ser possível usar até 8 placas em cascata, é necessário atribuir um endereço/numeração a partir dos pinos A0, A1 e A2 por uma sistema binário, o qual a porta tem valor 1 quando aterrada ao GND, dessa forma, a numeração obedece a tabela a seguir. Feitas as devidas conexões, estão a disposições do usuário 8 canais numerados de SC0 a SC7 e SD0 a SD7.
 Para a programação, é preciso fazer uso da biblioteca básica do "Wire.H", que tem como objetivo gerenciar os dispositivos I2C.
 
-![](https://cdn.discordapp.com/attachments/878076347468120094/1296562013681619096/jhgfd.png?ex=6712bcf9&is=67116b79&hm=3ed58597ece3e1a0abe5ddd135503ffa826fef99626bbe83aa827e8a1cc469dc&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1296562013958312027/sdaf_.png?ex=6712bcf9&is=67116b79&hm=a275dae0b5a22df4a14bcb5aca7b3ee509ac828d2b4c24feffafb9464a048b14&)
+![](https://i.imgur.com/FVGOeCR.png) ![](https://i.imgur.com/p9QDOHy.png)
 ## Tipos
-![](https://cdn.discordapp.com/attachments/878076347468120094/1296562013169913907/Design_sem_nome_6.png?ex=6712bcf8&is=67116b78&hm=1ddc93eca5d1aac35c14fe1b1948689fdb61c530a68318c8d6798fe85272e0d3&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1296562013404659786/hgf.png?ex=6712bcf8&is=67116b78&hm=f108b201edb6d116c418461232f6f9738cac80b50676cfe80fb6c13be337bce5&)
+![](https://i.imgur.com/P6ocK3Y.png) ![](https://i.imgur.com/mj4eIpt.png)
 
 ## Códigos de Exemplo
 ```
@@ -143,7 +143,7 @@ void loop() {
 Placas Shields são placas que podem ser acopladas ao Arduino, de forma que fica a cima com o objetivo de melhorar e adicionais capacidades. 
 Cada placa tem uma especialidade diferente, alguns serve para aumentar a quantidade de pinos, a exemplo, outras servem para colocar música, conectar a placa à internet e controlar motores. 
 
-![](https://cdn.discordapp.com/attachments/878076347468120094/1294378253108252865/Design_sem_nome_4.png?ex=670e16ef&is=670cc56f&hm=c0980285f79790a586291f0d10352c454a2bf93a922c9dcc6a49b790d12e3047&)
+![](https://i.imgur.com/Me5vqHq.png)
 
 ## Como utilizar?
 
@@ -151,7 +151,4 @@ Para utilizar, basta acoplar sobre a placa Arduino.
 
 ## Tipos
 
-![](https://cdn.discordapp.com/attachments/878076347468120094/1294378288873209946/4.png?ex=670e16f8&is=670cc578&hm=beeee163f1f639ce6be40e98894bd8644631bce9c6ed17af561650ca4194f472&) 
-![](https://cdn.discordapp.com/attachments/878076347468120094/1294378288382349382/3.png?ex=670e16f8&is=670cc578&hm=bc3930d1cd45b7ea19dfa5797537a1b7a9d03a320ee2f50e6e6cf3ebdd1a276e&) 
-![](https://cdn.discordapp.com/attachments/878076347468120094/1294378253360042017/Design_sem_nome_5.png?ex=670e16ef&is=670cc56f&hm=b5ba997ae7148122a017d2b26c9b290321243dd3af38da7573619177108c1f60&)
-![](https://cdn.discordapp.com/attachments/878076347468120094/1294378180550856735/xgsdxfrg.png?ex=670e16de&is=670cc55e&hm=dac0852d8668839ae7c190426db896288eff1c6f2768f0035e5b1bad0adc7da7&)
+![](https://i.imgur.com/mkeLL8D.png) ![](https://i.imgur.com/xC7bbKh.png) ![](https://i.imgur.com/fqRugBA.png) ![](https://i.imgur.com/pih0qxK.png)
