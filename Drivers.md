@@ -5,16 +5,16 @@
 A ponte H é um driver usado em motores de corrente contínua. Basicamente ele permite que um motor funcione no sentido horário e no anti-horário. 
 Seu nome faz jus ao esquema de ligação que lembra um H, já que a carga fica ligada entre quatro chaves, assim como mostrada na figura:
 
-![](https://cdn.discordapp.com/attachments/878076347468120094/1294378178768535593/mgxzsd.png?ex=670e16de&is=670cc55e&hm=7a9737e70754b7969d97f2f85bd2026f05c6c82f3279e1c7b717c62de1af1362&)
+![](https://i.imgur.com/lwZVNJA.png)
 
 ## Como utilizar?
 No driver em questão, possui 4 saídas para a ligação de 2 motores DC, sendo OUT1 e OUT2 para um motor e OUT3 e OUT4 para outro motor. Para permitir o funcionamento da placa, é necessário alimentá-la nas entradas VCC e GND. Por Conseguinte, são utilizadas as entradas IN1, IN2, IN3 E IN4 para controlar o sentido em que cada motor irá girar, sendo os terminais IN1 e IN2 para o motor conectado à saída dos pinos OUT1 e OUT2 e os terminais IN3 e IN3 controladores do motor da outra saída. Já a entrada ENA e ENB são responsáveis por receber o sinal PWM, que permite um controle da velocidade do motor.
 
-![](https://cdn.discordapp.com/attachments/878076347468120094/1294378255050080367/iw4t.png?ex=670e16f0&is=670cc570&hm=b706c9621f3fa3d606a4d72376ebda1720f4742e90d57424d877b1f6f8b29bca&)
+![](https://i.imgur.com/7muU6gl.png)
 
 ## Tipos
 
-![](https://cdn.discordapp.com/attachments/878076347468120094/1294378252432965723/Design_sem_nome_2.png?ex=670e16ef&is=670cc56f&hm=ed0ca3894e4dae7f3f8133b28c0a02c00f9b993c677c0d3652b1f46f33a68349&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378252768645210/Design_sem_nome_3.png?ex=670e16ef&is=670cc56f&hm=fda3d6407f62497eaec446688c25e5b91dd18fb95814ba0d48808755ef5e1300&) ![](https://cdn.discordapp.com/attachments/878076347468120094/1294378253108252865/Design_sem_nome_4.png?ex=670e16ef&is=670cc56f&hm=c0980285f79790a586291f0d10352c454a2bf93a922c9dcc6a49b790d12e3047&)
+![](https://i.imgur.com/L8whcyy.png) ![](https://i.imgur.com/TUU1AzG.png) ![](https://i.imgur.com/sGZwP0J.png)
 
 ## Códigos de Exemplo
 
